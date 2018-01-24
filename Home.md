@@ -1,2 +1,1 @@
-Welcome to the MemoryTraning wiki!
-![](https://imgur.com/a/YRwyc)
+[img]https://i.imgur.com/hYB5HDR.jpg[/img]
